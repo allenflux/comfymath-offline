@@ -1,0 +1,15 @@
+[project]
+name = "comfymath-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyMath with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "0.1.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfymath-offline"
+Upstream = "https://github.com/evanspearman/ComfyMath.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyMath (Offline)"
+Icon = ""

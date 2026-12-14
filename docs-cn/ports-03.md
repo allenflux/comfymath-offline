@@ -21,15 +21,7 @@
 
 工作流标识 `CM_FloatUnaryOperation`　·　菜单 `math/float`
 
-```mermaid
-flowchart LR
-    N["FloatUnaryOperation"]
-    A["op · COMBO<br/>a · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FloatUnaryOperation · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `CM_NumberBinaryCondition`　·　菜单 `math/float`
 
-```mermaid
-flowchart LR
-    N["NumberBinaryCondition"]
-    A["op · COMBO<br/>a · NUMBER<br/>b · NUMBER"] -->|必填| N
-    N -->|输出| Z["BOOL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NumberBinaryCondition · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,15 +50,7 @@ flowchart LR
 
 工作流标识 `CM_NearestSDXLExtendedResolution`　·　菜单 `math/graphics`
 
-```mermaid
-flowchart LR
-    N["NearestSDXLExtendedResolution"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NearestSDXLExtendedResolution · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +64,7 @@ flowchart LR
 
 工作流标识 `CM_NearestSDXLResolution`　·　菜单 `math/graphics`
 
-```mermaid
-flowchart LR
-    N["NearestSDXLResolution"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NearestSDXLResolution · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,15 +78,7 @@ flowchart LR
 
 工作流标识 `CM_SDXLExtendedResolution`　·　菜单 `math/graphics`
 
-```mermaid
-flowchart LR
-    N["SDXLExtendedResolution"]
-    A["resolution · COMBO"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXLExtendedResolution · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -132,15 +92,7 @@ flowchart LR
 
 工作流标识 `CM_SDXLResolution`　·　菜单 `math/graphics`
 
-```mermaid
-flowchart LR
-    N["SDXLResolution"]
-    A["resolution · COMBO"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXLResolution · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,15 +106,7 @@ flowchart LR
 
 工作流标识 `CM_IntBinaryCondition`　·　菜单 `math/int`
 
-```mermaid
-flowchart LR
-    N["IntBinaryCondition"]
-    A["op · COMBO<br/>a · INT<br/>b · INT"] -->|必填| N
-    N -->|输出| Z["BOOL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IntBinaryCondition · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,15 +121,7 @@ flowchart LR
 
 工作流标识 `CM_IntBinaryOperation`　·　菜单 `math/int`
 
-```mermaid
-flowchart LR
-    N["IntBinaryOperation"]
-    A["op · COMBO<br/>a · INT<br/>b · INT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IntBinaryOperation · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,15 +136,7 @@ flowchart LR
 
 工作流标识 `CM_IntUnaryCondition`　·　菜单 `math/int`
 
-```mermaid
-flowchart LR
-    N["IntUnaryCondition"]
-    A["op · COMBO<br/>a · INT"] -->|必填| N
-    N -->|输出| Z["BOOL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IntUnaryCondition · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -222,15 +150,7 @@ flowchart LR
 
 工作流标识 `CM_IntUnaryOperation`　·　菜单 `math/int`
 
-```mermaid
-flowchart LR
-    N["IntUnaryOperation"]
-    A["op · COMBO<br/>a · INT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IntUnaryOperation · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

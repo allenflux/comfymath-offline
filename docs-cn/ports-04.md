@@ -21,15 +21,7 @@
 
 工作流标识 `CM_NumberBinaryOperation`　·　菜单 `math/number`
 
-```mermaid
-flowchart LR
-    N["NumberBinaryOperation"]
-    A["op · COMBO<br/>a · NUMBER<br/>b · NUMBER"] -->|必填| N
-    N -->|输出| Z["NUMBER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NumberBinaryOperation · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `CM_NumberUnaryOperation`　·　菜单 `math/number`
 
-```mermaid
-flowchart LR
-    N["NumberUnaryOperation"]
-    A["op · COMBO<br/>a · NUMBER"] -->|必填| N
-    N -->|输出| Z["NUMBER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NumberUnaryOperation · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,15 +50,7 @@ flowchart LR
 
 工作流标识 `CM_Vec2BinaryCondition`　·　菜单 `math/vec2`
 
-```mermaid
-flowchart LR
-    N["Vec2BinaryCondition"]
-    A["op · COMBO<br/>a · VEC2<br/>b · VEC2"] -->|必填| N
-    N -->|输出| Z["BOOL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec2BinaryCondition · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,15 +65,7 @@ flowchart LR
 
 工作流标识 `CM_Vec2BinaryOperation`　·　菜单 `math/vec2`
 
-```mermaid
-flowchart LR
-    N["Vec2BinaryOperation"]
-    A["op · COMBO<br/>a · VEC2<br/>b · VEC2"] -->|必填| N
-    N -->|输出| Z["VEC2"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec2BinaryOperation · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -112,15 +80,7 @@ flowchart LR
 
 工作流标识 `CM_Vec2ScalarOperation`　·　菜单 `math/vec2`
 
-```mermaid
-flowchart LR
-    N["Vec2ScalarOperation"]
-    A["op · COMBO<br/>a · VEC2<br/>b · FLOAT"] -->|必填| N
-    N -->|输出| Z["VEC2"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec2ScalarOperation · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -135,15 +95,7 @@ flowchart LR
 
 工作流标识 `CM_Vec2ToScalarBinaryOperation`　·　菜单 `math/vec2`
 
-```mermaid
-flowchart LR
-    N["Vec2ToScalarBinaryOperation"]
-    A["op · COMBO<br/>a · VEC2<br/>b · VEC2"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec2ToScalarBinaryOperation · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -158,15 +110,7 @@ flowchart LR
 
 工作流标识 `CM_Vec2ToScalarUnaryOperation`　·　菜单 `math/vec2`
 
-```mermaid
-flowchart LR
-    N["Vec2ToScalarUnaryOperation"]
-    A["op · COMBO<br/>a · VEC2"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec2ToScalarUnaryOperation · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,15 +124,7 @@ flowchart LR
 
 工作流标识 `CM_Vec2UnaryCondition`　·　菜单 `math/vec2`
 
-```mermaid
-flowchart LR
-    N["Vec2UnaryCondition"]
-    A["op · COMBO<br/>a · VEC2"] -->|必填| N
-    N -->|输出| Z["BOOL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec2UnaryCondition · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -202,15 +138,7 @@ flowchart LR
 
 工作流标识 `CM_Vec2UnaryOperation`　·　菜单 `math/vec2`
 
-```mermaid
-flowchart LR
-    N["Vec2UnaryOperation"]
-    A["op · COMBO<br/>a · VEC2"] -->|必填| N
-    N -->|输出| Z["VEC2"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec2UnaryOperation · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -224,15 +152,7 @@ flowchart LR
 
 工作流标识 `CM_Vec3BinaryCondition`　·　菜单 `math/vec3`
 
-```mermaid
-flowchart LR
-    N["Vec3BinaryCondition"]
-    A["op · COMBO<br/>a · VEC3<br/>b · VEC3"] -->|必填| N
-    N -->|输出| Z["BOOL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec3BinaryCondition · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

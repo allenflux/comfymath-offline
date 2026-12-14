@@ -21,15 +21,7 @@
 
 工作流标识 `CM_FloatToInt`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["FloatToInt"]
-    A["a · FLOAT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FloatToInt · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `CM_FloatToNumber`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["FloatToNumber"]
-    A["a · FLOAT"] -->|必填| N
-    N -->|输出| Z["NUMBER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FloatToNumber · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -63,15 +47,7 @@ flowchart LR
 
 工作流标识 `CM_IntToBool`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["IntToBool"]
-    A["a · INT"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IntToBool · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -84,15 +60,7 @@ flowchart LR
 
 工作流标识 `CM_IntToFloat`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["IntToFloat"]
-    A["a · INT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IntToFloat · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,15 +73,7 @@ flowchart LR
 
 工作流标识 `CM_IntToNumber`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["IntToNumber"]
-    A["a · INT"] -->|必填| N
-    N -->|输出| Z["NUMBER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IntToNumber · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -126,15 +86,7 @@ flowchart LR
 
 工作流标识 `CM_NumberToFloat`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["NumberToFloat"]
-    A["a · NUMBER"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NumberToFloat · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -147,15 +99,7 @@ flowchart LR
 
 工作流标识 `CM_NumberToInt`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["NumberToInt"]
-    A["a · NUMBER"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NumberToInt · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +112,7 @@ flowchart LR
 
 工作流标识 `CM_FloatBinaryCondition`　·　菜单 `math/float`
 
-```mermaid
-flowchart LR
-    N["FloatBinaryCondition"]
-    A["op · COMBO<br/>a · FLOAT<br/>b · FLOAT"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FloatBinaryCondition · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -191,15 +127,7 @@ flowchart LR
 
 工作流标识 `CM_FloatBinaryOperation`　·　菜单 `math/float`
 
-```mermaid
-flowchart LR
-    N["FloatBinaryOperation"]
-    A["op · COMBO<br/>a · FLOAT<br/>b · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FloatBinaryOperation · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -214,15 +142,7 @@ flowchart LR
 
 工作流标识 `CM_FloatUnaryCondition`　·　菜单 `math/float`
 
-```mermaid
-flowchart LR
-    N["FloatUnaryCondition"]
-    A["op · COMBO<br/>a · FLOAT"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FloatUnaryCondition · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

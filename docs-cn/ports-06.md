@@ -14,15 +14,7 @@
 
 工作流标识 `CM_Vec4ToScalarUnaryOperation`　·　菜单 `math/vec4`
 
-```mermaid
-flowchart LR
-    N["Vec4ToScalarUnaryOperation"]
-    A["op · COMBO<br/>a · VEC4"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec4ToScalarUnaryOperation · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -36,15 +28,7 @@ flowchart LR
 
 工作流标识 `CM_Vec4UnaryCondition`　·　菜单 `math/vec4`
 
-```mermaid
-flowchart LR
-    N["Vec4UnaryCondition"]
-    A["op · COMBO<br/>a · VEC4"] -->|必填| N
-    N -->|输出| Z["BOOL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec4UnaryCondition · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -58,15 +42,7 @@ flowchart LR
 
 工作流标识 `CM_Vec4UnaryOperation`　·　菜单 `math/vec4`
 
-```mermaid
-flowchart LR
-    N["Vec4UnaryOperation"]
-    A["op · COMBO<br/>a · VEC4"] -->|必填| N
-    N -->|输出| Z["VEC4"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Vec4UnaryOperation · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

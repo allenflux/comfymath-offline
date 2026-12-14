@@ -21,15 +21,7 @@
 
 工作流标识 `CM_NumberUnaryCondition`　·　菜单 `math/Number`
 
-```mermaid
-flowchart LR
-    N["NumberUnaryCondition"]
-    A["op · COMBO<br/>a · NUMBER"] -->|必填| N
-    N -->|输出| Z["BOOL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NumberUnaryCondition · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `CM_BoolBinaryOperation`　·　菜单 `math/bool`
 
-```mermaid
-flowchart LR
-    N["BoolBinaryOperation"]
-    A["op · COMBO<br/>a · BOOLEAN<br/>b · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BoolBinaryOperation · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,15 +50,7 @@ flowchart LR
 
 工作流标识 `CM_BoolUnaryOperation`　·　菜单 `math/bool`
 
-```mermaid
-flowchart LR
-    N["BoolUnaryOperation"]
-    A["op · COMBO<br/>a · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BoolUnaryOperation · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +64,7 @@ flowchart LR
 
 工作流标识 `CM_BoolToInt`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["BoolToInt"]
-    A["a · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BoolToInt · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,15 +77,7 @@ flowchart LR
 
 工作流标识 `CM_BreakoutVec2`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["BreakoutVec2"]
-    A["a · VEC2"] -->|必填| N
-    N -->|输出| Z["FLOAT<br/>FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BreakoutVec2 · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -131,15 +91,7 @@ flowchart LR
 
 工作流标识 `CM_BreakoutVec3`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["BreakoutVec3"]
-    A["a · VEC3"] -->|必填| N
-    N -->|输出| Z["FLOAT<br/>FLOAT<br/>FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BreakoutVec3 · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,15 +106,7 @@ flowchart LR
 
 工作流标识 `CM_BreakoutVec4`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["BreakoutVec4"]
-    A["a · VEC4"] -->|必填| N
-    N -->|输出| Z["FLOAT<br/>FLOAT<br/>FLOAT<br/>FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BreakoutVec4 · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -178,15 +122,7 @@ flowchart LR
 
 工作流标识 `CM_ComposeVec2`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["ComposeVec2"]
-    A["x · FLOAT<br/>y · FLOAT"] -->|必填| N
-    N -->|输出| Z["VEC2"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ComposeVec2 · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,15 +136,7 @@ flowchart LR
 
 工作流标识 `CM_ComposeVec3`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["ComposeVec3"]
-    A["x · FLOAT<br/>y · FLOAT<br/>z · FLOAT"] -->|必填| N
-    N -->|输出| Z["VEC3"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ComposeVec3 · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -223,15 +151,7 @@ flowchart LR
 
 工作流标识 `CM_ComposeVec4`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["ComposeVec4"]
-    A["x · FLOAT<br/>y · FLOAT<br/>z · FLOAT<br/>w · FLOAT"] -->|必填| N
-    N -->|输出| Z["VEC4"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ComposeVec4 · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

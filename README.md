@@ -1,25 +1,20 @@
-# ComfyMath
+<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="ComfyMath · 用向量和标量计算图像尺寸与比例"></h1>
 
-在画布上计算尺寸、比例和判断条件，支持布尔值、整数、浮点数及向量。例如，把宽高拆成两个分量，分别缩放并转换为整数，再传给图像处理节点。
+<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a>　<a href="https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/005-integer-product.json"><img src="docs-cn/art/example.svg" alt="示例工作流" width="144"></a></p>
 
-[节点索引](#catalog)　·　[示例工作流 ↗](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/005-integer-product.json)　·　[打包说明](PACKAGING.md)　·　[许可协议](LICENSE)　·　[原版说明](#original)
+输入一组宽高，用同一个比例缩放两条边，再把结果转成整数传给图像节点。也可以在画布上组合布尔判断、整数、浮点数和向量运算。
 
 ## 使用示例
 
-```mermaid
-flowchart LR
-    A["拆分宽高向量"] --> B["分别乘以缩放比例"] --> C["转成整数尺寸"] --> D["接到缩放节点"]
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style C fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style D fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![拆分宽高向量 → 分别乘以缩放比例 → 转成整数尺寸 → 接到缩放节点](docs-cn/art/workflow.svg)
+
+<a name="install"></a>
 
 ## 安装与定位
 
 接口参考版本 **0.1.5**　·　**53** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
 
-在已配置对应 Registry 的 ComfyUI 环境中，使用以下命令安装指定版本。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
 
 ```bash
 comfy node install comfymath-offline@0.1.5 --mode local --no-deps --exit-on-fail
@@ -31,7 +26,7 @@ comfy node install comfymath-offline@0.1.5 --mode local --no-deps --exit-on-fail
 
 ## 节点索引
 
-点击节点名查看接线图。蓝色表示必填项，橙色表示可选项，绿色表示输出。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
+点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
 
 | 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
 |:---|:---|---:|:---|
@@ -88,6 +83,10 @@ comfy node install comfymath-offline@0.1.5 --mode local --no-deps --exit-on-fail
 | [Vec4ToScalarUnaryOperation](docs-cn/ports-06.md#node-51) | `CM_Vec4ToScalarUnaryOperation` | 2 / 0 | `FLOAT` |
 | [Vec4UnaryCondition](docs-cn/ports-06.md#node-52) | `CM_Vec4UnaryCondition` | 2 / 0 | `BOOL` |
 | [Vec4UnaryOperation](docs-cn/ports-06.md#node-53) | `CM_Vec4UnaryOperation` | 2 / 0 | `VEC4` |
+
+## 参考资料
+
+[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
 
 <a name="original"></a>
 
